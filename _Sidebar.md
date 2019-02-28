@@ -5,6 +5,7 @@
     * [[CO32 Pictures]]
     * [[CO32 Sales]]
 * [[Hacks]]
+    * [[Electric]]
 * [[DIY]]
     * [[Self Steering Wind Vanes]]
         * [[Documentation]]
