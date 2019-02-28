@@ -1,0 +1,1 @@
+* [Vertical Axis Wind Turbine](https://www.leadingedgepower.com/shop/store/wind-turbines/vertical-axis-wind-turbines/le-v150-vertical-axis-turbine-1121392.html?pid=1121392&gclid=Cj0KCQiAj4biBRC-ARIsAA4WaFgwl6iHABrrCTeqls8uEZ8NLDZ7m_qVbFhuH-YAnXz9dSbnG_HHsIwaAstbEALw_wcB)
