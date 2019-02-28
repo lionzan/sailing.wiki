@@ -9,3 +9,4 @@
     * [[Self Steering Wind Vanes]]
         * [[Documentation]]
         * [[DIY Project]]
+* [[Books]]
