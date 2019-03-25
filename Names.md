@@ -1,0 +1,3 @@
+[Rifstangi](https://www.icelandairhotels.com/magazine/blog/the-5-extreme-points-of-iceland-and-why-you-should-go-there-1) - the Northernmost cape of Iceland, 3 km from the Polar Circle
+
+[Giddy]() - **having a sensation of whirling and a tendency to fall or stagger; dizzy**. *"Luke felt almost giddy with relief"* - Synonyms: dizzy, light-headed, faint, weak, weak at the knees, unsteady, shaky, wobbly, off balance
