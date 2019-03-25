@@ -10,4 +10,5 @@
     * [[Self Steering Wind Vanes]]
         * [[Documentation]]
         * [[DIY Project]]
+    * [[Chart Plotter]]
 * [[Books]]
